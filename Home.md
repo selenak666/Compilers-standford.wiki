@@ -1,2 +1,2 @@
 ## **Syllabus**
-![](https://ibb.co/r63Qc0h)
+![](https://i.ibb.co/6P8y1wS/1.jpg)
